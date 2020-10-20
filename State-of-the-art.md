@@ -43,7 +43,7 @@ GANSynth, openai jukebox, wavegan, musegan, midinet, WGANSing
 
 ## GPT(will be used for generating lyrics)
 
-As a small description using Q&A:
+#### As a small description using Q&A:
 
 1. What is a GPT and its purpose?
     * A GPT(Generative Pre-Training) is an gigantic Artificial Intelligence neural network model that is based on deep learning, which has as purpose mostly generating text as similar with a human as possible	
