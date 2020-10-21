@@ -11,9 +11,9 @@ Soon after their invention, many researchers saw the great potential of GANs, fu
 * creation of synthetic healthcare data 
 * approximations and data generations in physics experiments etc.
 
-Existing projects using GANs to generate instrumental music and/or vocals:
+Projects using GANs to generate instrumental music and/or vocals:
 
-1. MuseGAN (https://github.com/salu133445/musegan)
+1. MuseGAN (https://github.com/salu133445/musegan, https://arxiv.org/abs/1709.06298)
 
     * project on music generation which generates polyphonic music of multiple instruments (music generated from scratch or accompanying a given track)
     * bars as the basic compositional unit, multiple-track piano-roll representation
@@ -23,13 +23,20 @@ Existing projects using GANs to generate instrumental music and/or vocals:
     * metrics for evaluation: EB (ratio of empty bars), UPC (number of used pitch classes per bar), QN (ratio of “qualified” notes), DP (ratio of notes in 8 or 16 beat patterns) and TD (tonal distance)
     * a listening test with 144 subjects was conducted, every subject had to listen to nine music clips in random order and rate them in terms of whether they had pleasant harmony, had unified rhythm, had a clear musical structure, were coherent + an overal rating in a 5-point Likert scale
 
-2. WGANSing (https://github.com/MTG/WGANSing)
+2. WGANSing (https://github.com/MTG/WGANSing, https://arxiv.org/abs/1903.10729)
+    * a multi-voice singing voice synthesizer inspired by the DCGAN (Deep Convolutions Generative Adversarial Networks) architecture and optimized using the Wasserstein-GAN algorithm
+    * uses a block-wise generative model for singing voice synthesis, which allows for modelling temporal dependencies among features, much like the inter-pixel dependencies are modelled by the GAN architecture in image generation; only the timbre is modelled     
+    * Wasserstein-GAN was chosen over the regular GAN to solve issues like vanishing gradient, mode collapse and instability; it optimizes an efficient approximation of the Earth-Mover (EM) distance between the generated and the real distributions
+    * for the generator, an encoder-decoder schema was used; both the encoder and the decoder consist of 5 convolutional layers with filter size 3; the connections between their corresponding layers follow the U-Net architecture
+    * the input conditioning of the system consists of frame-wise phoneme annotations, represented as a one-hot vector and continuous fundamental frequency extracted by the spectral autocorrelation algorithm; additionally, the system is conditioned on the singer identity as a one-hot vector broadcast throughout the time dimension
+    * the WORLD vocoder was used for the acoustic modelling of the singing voice
+    * the used dataset was the NUS-48E corpus, consisting of 48 popular English songs, sung by 12 male and female singers, leading to a total of 169 minutes of recordings with over 
+    * 25 000 phoneme annotations
+    * for objective evaluation, the Mel-Cepstral Distortion metric was used, while for subjective evaluation, an online AB test with participants being asked to choose between two presented examples of phrases from the songs; also in the evaluation, the system is compared to the NPSS (Neural Parametric Singing Synthesiser, a deep learning based singing voice synthesis method) trained on the same dataset, to the re-synthesis of the original songs using the WORLD vocoder and also to samples of WGANSing with different singers 
+    * the results show that the proposed model is qualitatively competitive with regards to both the original baseline and the NPSS 
 
-    * a multi-voice singing voice synthesizer based on the Wasserstein-GAN
-  	
-#### GAN in the audio field: 
-
-GANSynth, openai jukebox, wavegan, musegan, midinet, WGANSing
+Other similar projects using GAN:
+GANSynth, WaveGAN, MuseGAN, MidiNet
 
 #### GAN related links:
 
