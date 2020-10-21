@@ -11,7 +11,7 @@ Soon after their invention, many researchers saw the great potential of GANs, fu
 * creation of synthetic healthcare data 
 * approximations and data generations in physics experiments etc.
 
-Projects using GANs to generate instrumental music and/or vocals:
+#### Projects using GANs to generate instrumental music and/or vocals:
 
 1. MuseGAN (https://github.com/salu133445/musegan, https://arxiv.org/abs/1709.06298)
 
@@ -21,7 +21,8 @@ Projects using GANs to generate instrumental music and/or vocals:
     * two methods to model the temporal structure: generation from scratch (generates fixed-length musical phrases by viewing bar progression as another dimension to grow the generator) and track-conditional generation (the bar sequence of a specific track is given by hand and tries to learn the temporal structure of that track to generate the remaining tracks)
     * datasets: a piano-roll dataset derived from the Lakh MIDI dataset (over 176 000 unique MIDI files) and a subset derived from LMD-matched (over 45 000 MIDIs matched to entries in the Million Song Dataset)
     * metrics for evaluation: EB (ratio of empty bars), UPC (number of used pitch classes per bar), QN (ratio of “qualified” notes), DP (ratio of notes in 8 or 16 beat patterns) and TD (tonal distance)
-    * a listening test with 144 subjects was conducted, every subject had to listen to nine music clips in random order and rate them in terms of whether they had pleasant harmony, had unified rhythm, had a clear musical structure, were coherent + an overal rating in a 5-point Likert scale
+    * a listening test with 144 subjects was conducted, every subject had to listen to nine music clips in random order and rate them in terms of whether they had pleasant harmony, had unified rhythm, had a clear musical structure, were coherent + an overall rating in a 5-point Likert scale
+    * the results show that the hybrid model is preferred by pros and non-pros for generation from scratch and by pros for conditional generation, while the jamming model is preferred by non-pros for conditional generation; they also suggest that the composer and the hybrid models perform better at handling inter-track interdependency
 
 2. WGANSing (https://github.com/MTG/WGANSing, https://arxiv.org/abs/1903.10729)
     * a multi-voice singing voice synthesizer inspired by the DCGAN (Deep Convolutions Generative Adversarial Networks) architecture and optimized using the Wasserstein-GAN algorithm
