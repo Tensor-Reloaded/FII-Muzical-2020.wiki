@@ -36,14 +36,21 @@ Soon after their invention, many researchers saw the great potential of GANs, fu
     * for objective evaluation, the Mel-Cepstral Distortion metric was used, while for subjective evaluation, an online AB test with participants being asked to choose between two presented examples of phrases from the songs; also in the evaluation, the system is compared to the NPSS (Neural Parametric Singing Synthesiser, a deep learning based singing voice synthesis method) trained on the same dataset, to the re-synthesis of the original songs using the WORLD vocoder and also to samples of WGANSing with different singers 
     * the results show that the proposed model is qualitatively competitive with regards to both the original baseline and the NPSS 
 
-Other similar projects using GAN:
+#### Other similar projects using GAN:
 GANSynth, WaveGAN, MuseGAN, MidiNet
 
-#### GAN related links:
+#### Tools for working with GANs
+https://poloclub.github.io/ganlab/ - interactive visualization tool to learn and experiment with Generative Adversarial Networks (GANs)
+https://github.com/hannesdm/gan-tools - repository containing the boilerplate code necessary to train Generative Adversarial Networks in the standard, non-saturating framework and in the Wasserstein framework
+https://github.com/tensorflow/gan - tooling for GANs in TensorFlow
+https://torchgan.readthedocs.io/en/latest/ - package providing an easy to use API for training popular GANs as well as develop newer variants
+https://github.com/kwotsin/mimicry - PyTorch GAN library that reproduces research results for popular GANs 
 
-1. https://en.wikipedia.org/wiki/Generative_adversarial_network#Method
+#### Other useful GAN related links:
+
+1. https://en.wikipedia.org/wiki/Generative_adversarial_network
 2. https://papers.nips.cc/paper/5423-generative-adversarial-nets.pdf
-3. https://www.frontiersin.org/articles/10.3389/fpubh.2020.00164/full#h3
+3. https://www.frontiersin.org/articles/10.3389/fpubh.2020.00164/full
 4. https://www.mathworks.com/help/deeplearning/ug/train-generative-adversarial-network.html
 5. https://github.com/nightrome/really-awesome-gan - applications of GANs
 6. https://machinelearningmastery.com/impressive-applications-of-generative-adversarial-networks/
