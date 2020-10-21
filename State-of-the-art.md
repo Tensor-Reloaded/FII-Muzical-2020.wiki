@@ -40,21 +40,21 @@ Soon after their invention, many researchers saw the great potential of GANs, fu
 GANSynth, WaveGAN, MuseGAN, MidiNet
 
 #### Tools for working with GANs
-https://poloclub.github.io/ganlab/ - interactive visualization tool to learn and experiment with Generative Adversarial Networks (GANs)
-https://github.com/hannesdm/gan-tools - repository containing the boilerplate code necessary to train Generative Adversarial Networks in the standard, non-saturating framework and in the Wasserstein framework
-https://github.com/tensorflow/gan - tooling for GANs in TensorFlow
-https://torchgan.readthedocs.io/en/latest/ - package providing an easy to use API for training popular GANs as well as develop newer variants
-https://github.com/kwotsin/mimicry - PyTorch GAN library that reproduces research results for popular GANs 
+* https://poloclub.github.io/ganlab/ - interactive visualization tool to learn and experiment with Generative Adversarial Networks (GANs)
+* https://github.com/hannesdm/gan-tools - repository containing the boilerplate code necessary to train Generative Adversarial Networks in the standard, non-saturating framework and in the Wasserstein framework
+* https://github.com/tensorflow/gan - tooling for GANs in TensorFlow
+* https://torchgan.readthedocs.io/en/latest/ - package providing an easy to use API for training popular GANs as well as develop newer variants
+* https://github.com/kwotsin/mimicry - PyTorch GAN library that reproduces research results for popular GANs 
 
 #### Other useful GAN related links:
 
-1. https://en.wikipedia.org/wiki/Generative_adversarial_network
-2. https://papers.nips.cc/paper/5423-generative-adversarial-nets.pdf
-3. https://www.frontiersin.org/articles/10.3389/fpubh.2020.00164/full
-4. https://www.mathworks.com/help/deeplearning/ug/train-generative-adversarial-network.html
-5. https://github.com/nightrome/really-awesome-gan - applications of GANs
-6. https://machinelearningmastery.com/impressive-applications-of-generative-adversarial-networks/
-7. https://www.manning.com/books/gans-in-action
+* https://en.wikipedia.org/wiki/Generative_adversarial_network
+* https://papers.nips.cc/paper/5423-generative-adversarial-nets.pdf
+* https://www.frontiersin.org/articles/10.3389/fpubh.2020.00164/full
+* https://www.mathworks.com/help/deeplearning/ug/train-generative-adversarial-network.html
+* https://github.com/nightrome/really-awesome-gan - applications of GANs
+* https://machinelearningmastery.com/impressive-applications-of-generative-adversarial-networks/
+* https://www.manning.com/books/gans-in-action
 
 ## GPT(will be used for generating lyrics)
 
